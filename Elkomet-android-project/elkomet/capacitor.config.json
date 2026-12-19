@@ -1,0 +1,9 @@
+{
+  "appId": "ru.elkomet.game",
+  "appName": "Ёлкомёт",
+  "webDir": "www",
+  "backgroundColor": "#081938",
+  "android": {
+    "allowMixedContent": false
+  }
+}
